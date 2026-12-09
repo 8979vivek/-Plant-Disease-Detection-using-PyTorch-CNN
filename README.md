@@ -2,7 +2,7 @@
 A deep learning project that classifies plant leaf diseases across 15 categories using a custom Convolutional Neural Network (CNN) built from scratch in PyTorch. The pipeline includes automated dataset downloading, data augmentation, early stopping, learning rate scheduling, evaluation metrics, and Grad-CAM visual explanations.
 
 
- ##Features
+ ## Features
 
 • Automated Data Pipeline: Downloads the PlantVillage dataset directly via kagglehub and splits it into training (70%), validation (15%), and test (15%) sets.
 • Custom CNN Architecture: A 4-block convolutional neural network with Batch Normalization, ReLU activations, MaxPooling, and Dropout layers for regularization.
@@ -10,26 +10,26 @@ A deep learning project that classifies plant leaf diseases across 15 categories
 • Comprehensive Evaluation: Generates interactive training curves (Plotly), a classification report (precision, recall, F1-score), and a confusion matrix heatmap (Seaborn).
 • Model Interpretability (Grad-CAM): Visualizes which parts of a leaf the model focuses on when making predictions.
 
- ##Tech Stack
+ ## Tech Stack
 
 • Deep Learning: PyTorch, Torchvision
 • Data Processing & Metrics: NumPy, Scikit-learn, Pillow (PIL), OpenCV
 • Visualization: Matplotlib, Seaborn, Plotly
 • Dataset Management: KaggleHub
 
- ##Dataset
+ ## Dataset
 
 This project uses the PlantVillage Dataset (emmarex/plantdisease on Kaggle), which contains labeled images of healthy and diseased crop leaves (such as tomato, potato, and bell pepper).
 • Image Resolution: Resized to 128x128 pixels
 • Augmentations (Training): Random horizontal flips, random rotations (± 10°), color jittering, and standard normalization.
 
- ##Model Architecture
+ ## Model Architecture
 
 The CNNClassifier consists of:
 1. Convolutional Backbone: 4 sequential blocks (Conv2d → ReLU → BatchNorm2d → MaxPool2d) expanding channels from 3 → 32 → 64 → 128 → 256.
 2. Classifier Head: Flattened feature maps passed through Dropout(0.5) → Linear(16384, 512) → ReLU → Dropout(0.5) → Linear(512, num_classes).
 
- ##Getting Started
+ ## Getting Started
 
 
 1. Prerequisites
