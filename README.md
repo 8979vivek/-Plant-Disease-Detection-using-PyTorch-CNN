@@ -46,14 +46,14 @@ The CNNClassifier consists of:
  Install the required Python libraries:
  bash
  pip install torch torchvision kagglehub scikit-learn matplotlib seaborn plotly opencv-   python pillow numpy
- Use code with caution.
+ 
 
 2.Run the Training & Evaluation Pipeline:
 
  Execute the main script to download the data, train the model for up to 50 epochs, and   generate evaluation plots:
  bash
  python main.py
- Use code with caution.
+
 
 3.Output Files:
 
